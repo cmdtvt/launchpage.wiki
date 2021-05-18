@@ -9,7 +9,7 @@ Launchpage let's you store links to different webpage's when you start your brow
 To install launchpage follow the next steps.
 
  1. Place launchpage's files into a folder that is acceccable from the internet.
- 2. Create database account and install the included database.sql file.
+ 2. Create database account and install the included database_empty.sql file.
  3. From launchpage's files modify settings.php to connect launchpage to your database. ($db_name, $db_user, $db_password)
  4. When navigating to the launchpage's website if no error's are shown page is ready for use.
 
